@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comfort Madu video portfolio</title>
+<meta name="claude:search" content="A video editor's portfolio website with playable short-form and landscape videos, an editing-timeline strip that jumps to each project, services, tools, experience and contact details. Bold cobalt and yellow design with large condensed lettering, like a showreel site or creative résumé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a creative's showreel site, confident and clean
+   IDEA the page behaves like an editing project: clips on a timeline, timecodes, a playhead
+   PICTURE the lead edit playing in a phone frame, then a full-width timeline of all six clips
+   COLOUR cobalt field, white, ink, caption-yellow accent
+   TYPE Anton (caption-style display) + Inter
+   LAYOUT laptop: name and pitch left, phone right, timeline band under; phone: stacked, phone under title */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0d18);--ink:light-dark(#0b0b14,#f2f3fb);--soft:light-dark(#5a5d73,#a9acc4);--line:light-dark(#e3e5f0,#262839);--card:light-dark(#f4f5fb,#151726);--blue:#2337ff;--blue2:#1626c9;--yel:#ffd400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;letter-spacing:.005em;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;cursor:pointer;font-size:15px;background:none;color:inherit}
+.btn.y{background:var(--yel);border-color:var(--yel);color:#0b0b14}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav .logo{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-weight:500;font-size:15px}
+nav .links a{text-decoration:none;opacity:.9}
+nav .links a:hover{opacity:1;text-decoration:underline}
+@media(max-width:600px){nav .links{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Comfort Madu</a>
+  <div class="links"><a href="#work">Work</a><a href="#services">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+  <a class="btn y" href="#contact" style="min-height:40px">Hire me</a>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(64px,11vw,148px);line-height:.92}
+.hero .role{font-size:clamp(20px,2.4vw,28px);font-weight:700;margin:18px 0 10px}
+.hero .role mark{background:var(--yel);color:#0b0b14;padding:0 .25em;border-radius:4px}
+.hero p.pitch{font-size:18px;max-width:34em;margin:0 0 26px;color:#e3e6ff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 28px;padding:0;list-style:none}
+.facts li{border-top:2px solid rgba(255,255,255,.35);padding-top:10px;font-size:14px;color:#dfe3ff}
+.facts b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,40px);color:#fff;line-height:1.1}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.phone{position:relative;justify-self:center;width:min(100%,310px);aspect-ratio:9/16;border-radius:38px;background:#05060f;padding:10px;box-shadow:0 30px 60px -20px rgba(0,0,20,.6),inset 0 0 0 2px #2b2f55}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:29px;display:block;background:#000}
+.phone .snd{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);min-height:40px;padding:0 16px;border-radius:999px;border:0;background:rgba(10,10,20,.72);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.phone .tag{position:absolute;top:22px;left:22px;background:var(--yel);color:#0b0b14;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.phone{width:min(78vw,300px)}}
+@media(max-width:460px){.facts{grid-template-columns:minmax(0,1fr)}.facts li{display:flex;align-items:baseline;gap:10px}.facts b{font-size:28px;flex:none}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="hgrid">
+    <div>
+      <h1>Comfort Madu</h1>
+      <p class="role"><mark>Short-form video editor</mark> &amp; AI video creator</p>
+      <p class="pitch">I turn raw footage, scripts and AI-generated scenes into tight, captioned videos for Reels, TikTok, Shorts and YouTube, from first idea to final export.</p>
+      <ul class="facts">
+        <li><b>10+</b>short-form edits a week</li>
+        <li><b>&lt;24 hrs</b>to deliver a 1-hour+ video</li>
+        <li><b>20+</b>e-learning videos produced</li>
+      </ul>
+      <div class="cta"><a class="btn y" href="#work">Watch my work</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="phone">
+      <video id="heroVid" src="v/cveb.mp4" poster="v/cveb.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <span class="tag">Now playing</span>
+      <button class="snd" id="snd" type="button">Tap for sound</button>
+    </div>
+  </div>
+</div>
+
+<style>
+.tl{margin-top:clamp(32px,4vw,56px);background:#0d1680;border-radius:14px 14px 0 0;padding:14px 16px 18px;color:#fff}
+.tl .head{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#b9c0ff;margin-bottom:8px;flex-wrap:wrap}
+.tl .scroll{overflow-x:auto;padding-bottom:4px}
+.track{position:relative;min-width:680px}
+.ruler{position:relative;height:22px;border-bottom:1px solid #3a46b8;font-size:12px;color:#9aa3f5;font-variant-numeric:tabular-nums}
+.ruler span{position:absolute;bottom:4px;transform:translateX(-50%);white-space:nowrap}
+.ruler span::after{content:"";position:absolute;left:50%;top:16px;width:1px;height:6px;background:#3a46b8}
+.clips{display:flex;gap:3px;margin-top:10px}
+.clip{min-width:70px;display:flex;flex-direction:column;justify-content:space-between;height:66px;padding:8px 10px;border-radius:8px;text-decoration:none;color:#0b0b14;overflow:hidden;transition:transform .15s}
+.clip:hover{transform:translateY(-3px)}
+.clip b{font-size:14px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clip small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;font-variant-numeric:tabular-nums;opacity:.8}
+.clip.v{background:var(--yel)}
+.clip.h{background:#8fa0ff}
+.audio{height:14px;margin-top:4px;border-radius:4px;background:repeating-linear-gradient(90deg,#3c4ad6 0 2px,transparent 2px 5px);opacity:.8}
+.playhead{position:absolute;top:0;bottom:0;width:2px;background:#ff4d4d;left:0;animation:ph 14s linear infinite}
+.playhead::before{content:"";position:absolute;top:-2px;left:-5px;border:6px solid transparent;border-top-color:#ff4d4d}
+@keyframes ph{from{left:0}to{left:100%}}
+</style>
+  <div class="wrap"><div class="tl" aria-label="Project timeline">
+    <div class="head"><span>Showreel timeline · six edits · click a clip to watch</span><span id="total"></span></div>
+    <div class="scroll"><div class="track">
+      <div class="ruler" id="ruler"></div>
+      <div class="clips" id="clips"></div>
+      <div class="audio"></div>
+      <div class="playhead"></div>
+    </div></div>
+  </div></div>
+</header>
+
+<style>
+.work h2{font-size:clamp(40px,5vw,60px)}
+.work .intro{color:var(--soft);max-width:40em;margin:10px 0 28px}
+.fmt{display:flex;align-items:baseline;gap:12px;margin:34px 0 16px;flex-wrap:wrap}
+.fmt h3{font-size:28px}
+.fmt span{color:var(--soft);font-size:15px}
+.grid{display:grid;gap:22px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.g2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.g4{grid-template-columns:minmax(0,1fr)}.g4 .card video{max-height:72vh}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.card video{width:100%;display:block;background:#000}
+.g4 .card video{aspect-ratio:9/16;object-fit:cover}
+.g2 .card video{aspect-ratio:16/9;object-fit:cover}
+.card .txt{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h4{margin:0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:24px;line-height:1.1}
+.card .meta{font-size:13px;color:var(--soft);font-weight:500}
+.card p{margin:0;font-size:15px;line-height:1.55}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--blue) 12%,transparent);color:light-dark(var(--blue2),#b8c0ff)}
+.card.hl{outline:3px solid var(--yel);outline-offset:2px}
+</style>
+<main>
+<section class="band work" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="intro">Ads, interviews and promos for brands and creators, edited for the feed: strong hooks in the first seconds, captions you can follow with the sound off, and a clear call to action.</p>
+  <div class="fmt"><h3>Vertical · 9:16</h3><span>Reels, TikTok, YouTube Shorts</span></div>
+  <div class="grid g4" id="gV"></div>
+  <div class="fmt"><h3>Landscape · 16:9</h3><span>YouTube, websites, presentations</span></div>
+  <div class="grid g2" id="gH"></div>
+</div></section>
+
+<style>
+.svc{background:var(--card);border-block:1px solid var(--line)}
+.svc h2{font-size:clamp(36px,4.4vw,52px);margin-bottom:26px}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.sgrid h3{font-family:Inter,sans-serif;font-weight:700;font-size:19px;margin:12px 0 6px;letter-spacing:0}
+.sgrid p{margin:0;color:var(--soft);font-size:15.5px}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--blue);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;fill:none;stroke:var(--yel);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tools{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.tools b{margin-right:6px}
+.tools span{padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:14.5px}
+</style>
+<section class="band svc" id="services"><div class="wrap">
+  <h2>What I do</h2>
+  <div class="sgrid">
+    <div><div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div><h3>Short-form edits</h3><p>Reels, TikToks and Shorts cut for retention: fast hooks, tight pacing, smooth transitions.</p></div>
+    <div><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18 9.4l-4.2 1.8L12 16l-1.8-4.8L6 9.4l4.2-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><h3>AI video creation</h3><p>Scenes generated with Google Flow from written prompts, then edited into one coherent video.</p></div>
+    <div><div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 14h5M13 14h5M6 10h12"/></svg></div><h3>Captions &amp; motion text</h3><p>Word-by-word captions, animated titles and text overlays that work with the sound off.</p></div>
+    <div><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></div><h3>Script to screen</h3><p>I write the script, plan the visuals and edit the final cut, so you can start with just an idea.</p></div>
+  </div>
+  <div class="tools"><b>Tools</b><span>CapCut</span><span>Descript</span><span>Filmora</span><span>Google Flow</span><span>ChatGPT</span><span>Canva</span></div>
+</div></section>
+
+<style>
+.exp h2{font-size:clamp(36px,4.4vw,52px);margin-bottom:20px}
+.xrow{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.xrow:last-child{border-bottom:1px solid var(--line)}
+.xrow .when{font-weight:600;color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.xrow h3{font-family:Inter,sans-serif;font-weight:700;font-size:19px;letter-spacing:0}
+.xrow h3 span{font-weight:500;color:var(--soft)}
+.xrow p{margin:6px 0 0;max-width:62em}
+@media(max-width:600px){.xrow{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band exp" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="xrow"><div class="when">06/2026 – now</div><div><h3>Video Editor &amp; Graphic Design Intern <span>· D Global Growthfield, remote</span></h3><p>Producing educational videos for an online learning platform: writing lesson scripts, generating scenes with Google Flow and editing them in CapCut into clear, consistent lessons.</p></div></div>
+  <div class="xrow"><div class="when">01/2026 – 06/2026</div><div><h3>Video Editing Intern <span>· Plug99, remote</span></h3><p>Edited promos for Plug99, its Remote Hustle programme and the Chasing Klout Challenge, including interview edits and social ads.</p></div></div>
+  <div class="xrow"><div class="when">2025 – now</div><div><h3>Freelance Video Editor <span>· remote</span></h3><p>Promo, vlog and screen-recording edits for clients, plus my own motivational short-form videos.</p></div></div>
+</div></section>
+</main>
+
+<style>
+.contact{background:var(--blue);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:end}
+.contact h2{font-size:clamp(44px,6.5vw,84px);line-height:.98}
+.contact p{color:#dfe3ff;font-size:18px;max-width:30em;margin:16px 0 0}
+.cl{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cl li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px}
+.cl small{display:block;color:#b9c0ff;font-size:13px}
+.cl strong{font-size:17px;overflow-wrap:anywhere}
+.cl a.go,.cl button{min-height:44px;padding:0 16px;border-radius:999px;background:var(--yel);color:#0b0b14;border:0;font:600 14px Inter,sans-serif;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer;white-space:nowrap}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0d1680;color:#b9c0ff;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+<section class="band contact" id="contact"><div class="wrap cgrid">
+  <div>
+    <h2>Need an editor who delivers fast?</h2>
+    <p>I'm open to remote video editing and AI video roles, full-time or freelance. Based in Minna, Nigeria, working on West Africa Time (GMT+1).</p>
+  </div>
+  <ul class="cl">
+    <li><div><small>Email</small><strong>comfortmadu9@gmail.com</strong></div><button type="button" id="copy">Copy email</button></li>
+    <li><div><small>Phone / WhatsApp</small><strong>+234 815 799 2316</strong></div><a class="go" href="https://wa.me/2348157992316">WhatsApp</a></li>
+    <li><div><small>LinkedIn</small><strong>linkedin.com/in/comfortmadu</strong></div><a class="go" href="https://www.linkedin.com/in/comfortmadu">Open</a></li>
+  </ul>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Comfort Madu · Video editor &amp; AI video creator</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+const W=[
+ {id:'cveb',t:'Shoot. Send. Viral.',b:'CVEB',k:'Promo ad',d:61,f:'v',p:'An ad for a content-editing service: a presenter-led hook, phone-feed mock-ups, floating motion icons and a bold sign-up call to action.',g:['Promo ad','Motion graphics','Captions']},
+ {id:'collabs',t:'Grow Faster Together',b:'Creator Collabs',k:'Brand ad',d:49,f:'v',p:'A creator-collaboration package ad: a friendly presenter hook, kinetic titles, an animated map of Pan-African partnerships and a closing call to action.',g:['Brand ad','Kinetic titles','Map animation']},
+ {id:'klout',t:'Klout Diaries: Stage One',b:'Plug99 · Chasing Klout Challenge',k:'Interview edit',d:103,f:'v',p:'A contestant interview cut from real footage, with word-by-word captions, animated question cards and the Klout Diaries branding throughout.',g:['Interview','Real footage','Word-by-word captions']},
+ {id:'podcast',t:'Stop Hunting Leads',b:'Plug99',k:'Podcast-style clip',d:20,f:'v',p:'A talking-head clip with cutaway B-roll and animated captions, promoting the Plug99 platform and its ₦5 million reward.',g:['Talking head','B-roll','Animated captions']},
+ {id:'hustle',t:'Work Remote. Earn Global.',b:'Plug99 · Remote Hustle',k:'Launch ad',d:54,f:'h',p:'A launch ad for Plug99’s Remote Hustle programme: cinematic stock footage, highlighted captions, a website reveal and a clean end card.',g:['Launch ad','Stock footage','End card']},
+ {id:'scroll',t:'Stop the Scroll',b:'Video promo',k:'Promo',d:45,f:'h',p:'A fast-cut promo about winning attention in a crowded feed, with punchy 3D-style captions timed to the voiceover.',g:['Fast cuts','3D captions','Voiceover']}
+];
+const mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const card=w=>`<article class="card" id="w-${w.id}"><video src="v/${w.id}.mp4" poster="v/${w.id}.jpg" controls playsinline preload="none"></video><div class="txt"><div class="meta">${w.b} · ${w.k} · ${mm(w.d)}</div><h4>${w.t}</h4><p>${w.p}</p><div class="tags">${w.g.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`;
+document.getElementById('gV').innerHTML=W.filter(w=>w.f==='v').map(card).join('');
+document.getElementById('gH').innerHTML=W.filter(w=>w.f==='h').map(card).join('');
+const tot=W.reduce((a,w)=>a+w.d,0);
+document.getElementById('total').textContent='Total runtime '+mm(tot);
+document.getElementById('clips').innerHTML=W.map(w=>`<a class="clip ${w.f}" href="#w-${w.id}" data-id="${w.id}" style="flex:${w.d} 1 0" title="${w.t}"><b>${w.t}</b><small>${mm(w.d)} · ${w.f==='v'?'9:16':'16:9'}</small></a>`).join('');
+let r='';for(let s=0;s<=tot;s+=30){r+=`<span style="left:${s/tot*100}%">${s===0?'':mm(s)}</span>`}
+document.getElementById('ruler').innerHTML=r;
+document.getElementById('clips').addEventListener('click',e=>{const a=e.target.closest('.clip');if(!a)return;e.preventDefault();const c=document.getElementById('w-'+a.dataset.id);if(!c)return;c.scrollIntoView({behavior:'smooth',block:'center'});document.querySelectorAll('.card.hl').forEach(x=>x.classList.remove('hl'));c.classList.add('hl');setTimeout(()=>c.classList.remove('hl'),2200)});
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target&&v.id!=='heroVid')v.pause()});if(e.target.id!=='heroVid'){const h=document.getElementById('heroVid');h.muted=true;document.getElementById('snd').textContent='Tap for sound'}},true);
+const hv=document.getElementById('heroVid'),sb=document.getElementById('snd');
+sb.addEventListener('click',()=>{hv.muted=!hv.muted;if(!hv.muted){hv.currentTime=0;hv.play().catch(()=>{})}sb.textContent=hv.muted?'Tap for sound':'Mute'});
+const cp=document.getElementById('copy');
+cp.addEventListener('click',()=>{const done=t=>{cp.textContent=t;setTimeout(()=>cp.textContent='Copy email',1800)};if(navigator.clipboard){navigator.clipboard.writeText('comfortmadu9@gmail.com').then(()=>done('Copied'),()=>done('Select it above'))}else done('Select it above')});
+}
+</script>
+</body>
+</html>
