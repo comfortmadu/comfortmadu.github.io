@@ -48,7 +48,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="#top">Comfort Madu</a>
-  <div class="links"><a href="#work">Work</a><a href="#services">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#services">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
   <a class="btn" href="Comfort-Madu-CV.pdf" style="min-height:40px">Download CV</a><a class="btn y" href="#contact" style="min-height:40px">Hire me</a>
 </div></nav>
 
@@ -154,6 +154,30 @@ nav .links a:hover{opacity:1;text-decoration:underline}
   <div class="grid g4" id="gV"></div>
   <div class="fmt"><h3>Landscape · 16:9</h3><span>YouTube, websites, presentations</span></div>
   <div class="grid g2" id="gH"></div>
+</div></section>
+
+<style>
+.about .agrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.frame{position:relative;max-width:400px;justify-self:center;width:100%}
+.frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--yel);border-radius:22px}
+.frame img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;border:8px solid var(--blue)}
+.frame .rec{position:absolute;top:22px;left:22px;display:flex;align-items:center;gap:6px;background:rgba(10,10,20,.72);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.frame .rec i{width:9px;height:9px;border-radius:50%;background:#ff4d4d;display:block}
+.frame .tc{position:absolute;bottom:22px;right:22px;background:rgba(10,10,20,.72);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:6px;font-variant-numeric:tabular-nums}
+.about h2{font-size:clamp(40px,5vw,60px);margin-bottom:16px}
+.about p{margin:0 0 14px;max-width:36em;font-size:17px}
+.about .hi{font-size:clamp(20px,2.2vw,24px);font-weight:600;line-height:1.4}
+@media(max-width:760px){.about .agrid{grid-template-columns:minmax(0,1fr)}.frame{max-width:300px}}
+</style>
+<section class="band about" id="about"><div class="wrap agrid">
+  <div class="frame"><img src="me.jpg" alt="Portrait of Comfort Madu" width="720" height="900"><span class="rec"><i></i>REC</span><span class="tc">00:00:24:07</span></div>
+  <div>
+    <h2>About me</h2>
+    <p class="hi">I'm Comfort, a video editor who cares about the first three seconds as much as the last frame.</p>
+    <p>I edit short-form ads, interviews and educational videos, and I create AI video with Google Flow and HeyGen. At D Global Growthfield I help produce lessons for an online learning platform. At Plug99 I edited campaign promos and contestant interviews for the Chasing Klout Challenge.</p>
+    <p>My background is in biochemistry, so I'm comfortable turning complex topics into videos that are simple to follow. I work fast, take feedback well and deliver on deadline.</p>
+    <div class="cta" style="margin-top:20px"><a class="btn y" href="#contact" style="color:#0b0b14">Work with me</a><a class="btn" href="Comfort-Madu-CV.pdf">Download CV</a></div>
+  </div>
 </div></section>
 
 <style>
